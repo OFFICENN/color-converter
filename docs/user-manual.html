@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>カラーコード変換アプリ 操作説明書</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; line-height: 1.8; color: #1a1a2e; background: #f8f9fa; padding: 0; }
+  .header { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); color: #fff; padding: 48px 24px; text-align: center; }
+  .header h1 { font-size: 28px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.9; }
+  .container { max-width: 800px; margin: 0 auto; padding: 32px 24px 64px; }
+  h2 { font-size: 22px; color: #9b59b6; border-left: 4px solid #9b59b6; padding-left: 12px; margin: 40px 0 16px; }
+  h3 { font-size: 17px; color: #333; margin: 24px 0 8px; }
+  p, li { font-size: 15px; margin-bottom: 8px; }
+  ul, ol { padding-left: 24px; margin-bottom: 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+  th, td { border: 1px solid #dee2e6; padding: 10px 14px; text-align: left; }
+  th { background: #f5eef8; color: #444; font-weight: 600; }
+  tr:nth-child(even) td { background: #fdf8ff; }
+  .url-box { background: #f5eef8; border: 2px solid #9b59b6; border-radius: 10px; padding: 20px; margin: 16px 0; text-align: center; }
+  .url-box a { color: #9b59b6; font-size: 18px; font-weight: 700; word-break: break-all; }
+  .url-box .note { font-size: 13px; color: #888; margin-top: 8px; }
+  .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+  .feature-card { background: #fff; border: 1px solid #e8eaed; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .feature-card .icon { font-size: 32px; margin-bottom: 8px; }
+  .feature-card .title { font-weight: 700; font-size: 15px; color: #333; }
+  .feature-card .desc { font-size: 13px; color: #666; margin-top: 4px; }
+  .disclaimer { background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 10px; padding: 24px; margin: 24px 0; }
+  .disclaimer h3 { margin-top: 0; }
+  .disclaimer li { font-size: 14px; color: #555; }
+  .footer { text-align: center; padding: 32px; color: #999; font-size: 13px; border-top: 1px solid #eee; margin-top: 40px; }
+  @media (max-width: 600px) { .header h1 { font-size: 22px; } .container { padding: 20px 16px 48px; } }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>カラーコード変換アプリ</h1>
+  <p>操作説明書</p>
+</div>
+
+<div class="container">
+
+  <h2>商品の特徴</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="icon">🎨</div>
+      <div class="title">HEX / RGB / HSL 相互変換</div>
+      <div class="desc">主要3フォーマットをリアルタイムで変換</div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🖌️</div>
+      <div class="title">カラーピッカー</div>
+      <div class="desc">直感的に色を選択して即座に変換</div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🎚️</div>
+      <div class="title">HSLスライダー</div>
+      <div class="desc">色相・彩度・明度を細かく調整</div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📝</div>
+      <div class="title">CSS色名対応</div>
+      <div class="desc">red, skyblue等の色名入力にも対応</div>
+    </div>
+  </div>
+
+  <h2>アプリを開く</h2>
+  <div class="url-box">
+    <p style="margin-bottom: 8px; font-size: 14px; color: #555;">以下のURLをクリックしてアプリを開きます</p>
+    <a href="https://color-converter-cursol.vercel.app" target="_blank">※ 提供元からお知らせするURLをご利用ください</a>
+  </div>
+  <p>PC・スマートフォン・タブレットのブラウザからアクセスできます。インストール不要です。</p>
+
+  <h2>操作説明</h2>
+
+  <h3>色プレビュー</h3>
+  <p>画面上部に、現在選択中の色が大きなプレビューエリアで表示されます。プレビュー内にはHEXコードが自動コントラストで表示されます。</p>
+
+  <h3>カラーピッカー</h3>
+  <p>プレビューの下にあるカラーピッカーボタンから、直感的に色を選択できます。選択すると即座に全フォーマットに変換されます。</p>
+
+  <h3>コピー機能</h3>
+  <p>各カラーフォーマットの右側にあるコピーボタンを押すと、そのフォーマットの値がクリップボードにコピーされます。</p>
+  <table>
+    <tr><th>フォーマット</th><th>コピー例</th></tr>
+    <tr><td>HEX</td><td>#3B82F6</td></tr>
+    <tr><td>RGB</td><td>rgb(59, 130, 246)</td></tr>
+    <tr><td>HSL</td><td>hsl(217, 91%, 60%)</td></tr>
+  </table>
+
+  <h3>カラーコード入力</h3>
+  <p>「カラーコードを入力」欄に、以下の形式で色を入力できます。</p>
+  <table>
+    <tr><th>形式</th><th>入力例</th></tr>
+    <tr><td>HEX（#付き）</td><td>#FF5733</td></tr>
+    <tr><td>HEX（#なし）</td><td>FF5733</td></tr>
+    <tr><td>HEX（3桁短縮）</td><td>#F53</td></tr>
+    <tr><td>RGB</td><td>rgb(255, 87, 51)</td></tr>
+    <tr><td>HSL</td><td>hsl(11, 100%, 60%)</td></tr>
+    <tr><td>CSS色名</td><td>red, skyblue, coral 等</td></tr>
+  </table>
+  <p>入力後、Enterキーまたは「変換」ボタンで変換されます。HEX / RGB / HSL それぞれの入力フォームから直接値を編集することもできます。</p>
+
+  <h3>HSLスライダー</h3>
+  <p>3つのスライダーで直感的に色を調整できます。</p>
+  <table>
+    <tr><th>スライダー</th><th>範囲</th><th>説明</th></tr>
+    <tr><td>色相 (H)</td><td>0°〜360°</td><td>赤→黄→緑→水色→青→紫→赤</td></tr>
+    <tr><td>彩度 (S)</td><td>0%〜100%</td><td>0%でグレー、100%で鮮やか</td></tr>
+    <tr><td>明度 (L)</td><td>0%〜100%</td><td>0%で黒、50%で標準、100%で白</td></tr>
+  </table>
+
+  <h3>変換履歴</h3>
+  <p>変換した色は最大12色まで履歴として保存されます。履歴の色をクリックすると、その色に即座に切り替わります。</p>
+
+  <h3>ダークモード</h3>
+  <p>画面右上の丸いボタンで切り替えできます。初回アクセス時はお使いの端末のシステム設定に自動追従します。手動で切り替えた場合、次回以降もその設定が記憶されます。</p>
+
+  <div class="disclaimer">
+    <h3>免責事項</h3>
+    <ul>
+      <li>本アプリは無保証で提供されます。利用によって生じた損害について、開発者は一切の責任を負いません。</li>
+      <li>入力されたカラーデータはお使いのブラウザ内でのみ処理され、外部サーバーには送信されません。</li>
+      <li>色の変換結果はブラウザや表示環境により見え方が異なる場合があります。</li>
+      <li>推奨ブラウザ：Google Chrome / Microsoft Edge / Safari / Firefox の最新版</li>
+      <li>アプリの仕様は予告なく変更される場合があります。</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="footer">
+  &copy; OFFICENN
+</div>
+
+</body>
+</html>

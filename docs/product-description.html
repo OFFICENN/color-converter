@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【デザイナーじゃなくても】カラーコード変換ツール｜HEX・RGB・HSLをワンクリック変換</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif; line-height: 2; color: #222; background: #fff; padding: 0; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 60px; }
+  h1 { font-size: 22px; font-weight: 800; line-height: 1.6; margin-bottom: 32px; color: #1a1a2e; }
+  .section-title { font-size: 17px; font-weight: 700; color: #333; margin: 36px 0 12px; letter-spacing: 0.5px; }
+  p { font-size: 15px; margin-bottom: 12px; }
+  ul { list-style: none; padding-left: 0; margin-bottom: 16px; }
+  ul li { font-size: 15px; padding: 4px 0; padding-left: 20px; position: relative; }
+  ul li::before { content: "・"; position: absolute; left: 0; }
+  .feature-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  .feature-table th, .feature-table td { border: 1px solid #e0e0e0; padding: 10px 14px; text-align: left; }
+  .feature-table th { background: #f5eef8; font-weight: 600; white-space: nowrap; }
+  .check-list { margin: 12px 0 16px; padding-left: 4px; }
+  .check-list li { padding-left: 24px; }
+  .check-list li::before { content: "✔"; position: absolute; left: 0; color: #9b59b6; }
+  .deliver-box { background: #fdf8ff; border: 1px solid #e8d5f0; border-radius: 8px; padding: 20px 24px; margin: 16px 0; }
+  .deliver-box li::before { content: "📦"; position: absolute; left: -2px; }
+  .note-box { background: #fffbf0; border-left: 4px solid #f0c040; padding: 16px 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+  .note-box li::before { content: "⚠"; position: absolute; left: -2px; }
+  .developer-box { margin: 24px 0; }
+  .developer-box a { color: #9b59b6; text-decoration: none; font-weight: 600; }
+  .developer-box a:hover { text-decoration: underline; }
+  .hashtags { margin-top: 40px; font-size: 15px; color: #9b59b6; font-weight: 600; }
+  .divider { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+  @media (max-width: 600px) { .container { padding: 24px 16px 40px; } h1 { font-size: 19px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>【デザイナーじゃなくても】カラーコード変換ツール｜HEX・RGB・HSLをワンクリック変換</h1>
+
+<div class="section-title">✦ こんなお悩み、ありませんか？</div>
+<ul>
+  <li>Webサイトやスライドの色指定で「#3B82F6をRGBに変換して」と言われ、毎回検索していませんか？</li>
+  <li>ブランドカラーをHEX・RGB・HSLの3形式でまとめる作業、意外と手間がかかる</li>
+  <li>「この色、もう少し明るくしたい」をスライダーで直感的に調整したい</li>
+  <li>CSS色名（red, skyblue等）からカラーコードを調べたい場面が多い</li>
+</ul>
+
+<p>👆 1つでも当てはまるなら、このツールが<strong>「色」に関するムダな調べ物をゼロにします。</strong></p>
+
+<hr class="divider">
+
+<div class="section-title">✦ このツールでできること</div>
+<p>ブラウザを開くだけ。<strong>インストール不要。登録不要。</strong><br>
+カラーコードを入力するだけで、3つのフォーマットに即座に変換されます。</p>
+
+<table class="feature-table">
+  <tr><th>機能</th><th>内容</th></tr>
+  <tr><td>3形式の相互変換</td><td>HEX ⇔ RGB ⇔ HSL をリアルタイムで変換</td></tr>
+  <tr><td>カラーピッカー</td><td>直感的に色を選んで即変換</td></tr>
+  <tr><td>HSLスライダー</td><td>色相・彩度・明度をスライダーで微調整</td></tr>
+  <tr><td>CSS色名対応</td><td>「red」「skyblue」等の色名入力にも対応</td></tr>
+</table>
+
+<p>📌 さらに便利な機能。</p>
+<ul class="check-list">
+  <li>大きなプレビューエリアで色を視覚的に確認</li>
+  <li>各フォーマットをワンクリックコピー</li>
+  <li>最大12色の変換履歴を保存・再利用</li>
+  <li>HEX 3桁短縮形式（#F53）にも対応</li>
+</ul>
+
+<p>🌙 ダークモード対応。スマホ・PCどちらでも使えます。</p>
+
+<hr class="divider">
+
+<div class="section-title">✦ 使う前 → 使った後</div>
+<p>😩 <strong>Before：</strong>「#FFFFFFをRGBにすると…」と検索 → 変換サイトを開く → 別の色も調べたい → また検索…のループ。資料作成に集中できない</p>
+<p>😊 <strong>After：</strong>ブックマークを開いてコード入力。HEX・RGB・HSLが同時に表示。スライダーで「もう少し明るく」も一瞬。<br>
+<strong>→ 色に迷う時間がなくなり、資料やスライドの仕上がりスピードが格段にアップ。</strong></p>
+
+<hr class="divider">
+
+<div class="section-title">✦ 購入後にお届けするもの</div>
+<div class="deliver-box">
+  <ul>
+    <li>アプリURL（ブックマーク推奨）</li>
+    <li>操作説明書PDF</li>
+  </ul>
+</div>
+
+<hr class="divider">
+
+<div class="section-title">✦ 開発者について</div>
+<div class="developer-box">
+  <p>「現場で本当に使えるか」を最優先に設計しています。<br>
+  IT活用・業務効率化のご相談はこちらから承ります。</p>
+  <p>→ <a href="https://office-nanairo.net/otoiawase/" target="_blank">オフィスなないろ　相談フォーム</a></p>
+</div>
+
+<hr class="divider">
+
+<div class="section-title">✦ ご注意</div>
+<div class="note-box">
+  <ul>
+    <li>デジタルコンテンツのため、購入後の返金はお受けできません</li>
+    <li>URLは個人利用に限ります</li>
+  </ul>
+</div>
+
+<div class="hashtags">
+#カラーコード変換 #Web制作時短 #ノンデザイナー向け
+</div>
+
+</div>
+</body>
+</html>
